@@ -1,0 +1,27 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>La Cabine</title>
+<desc>Logo icône de La Cabine, studio de doublage amateur : badge sombre arrondi contenant une double forme d'onde miroir rouge et verte, avec un voyant ambre.</desc>
+<rect x="4" y="4" width="112" height="112" rx="24" fill="#0B0C10" stroke="#2A2E3A" stroke-width="1.5"/>
+<line x1="26" y1="60" x2="94" y2="60" stroke="#2A2E3A" stroke-width="1"/>
+<g>
+<rect x="26.0" y="48" width="4.6" height="12" rx="2" fill="#FF5D5D"/>
+<rect x="35.6" y="38" width="4.6" height="22" rx="2" fill="#FF5D5D"/>
+<rect x="45.2" y="30" width="4.6" height="30" rx="2" fill="#FF5D5D"/>
+<rect x="54.8" y="42" width="4.6" height="18" rx="2" fill="#FF5D5D"/>
+<rect x="64.4" y="26" width="4.6" height="34" rx="2" fill="#FF5D5D"/>
+<rect x="74.0" y="40" width="4.6" height="20" rx="2" fill="#FF5D5D"/>
+<rect x="83.6" y="32" width="4.6" height="28" rx="2" fill="#FF5D5D"/>
+<rect x="89.4" y="44" width="4.6" height="16" rx="2" fill="#FF5D5D"/>
+</g>
+<g>
+<rect x="26.0" y="60" width="4.6" height="10" rx="2" fill="#4FD6B0"/>
+<rect x="35.6" y="60" width="4.6" height="26" rx="2" fill="#4FD6B0"/>
+<rect x="45.2" y="60" width="4.6" height="18" rx="2" fill="#4FD6B0"/>
+<rect x="54.8" y="60" width="4.6" height="32" rx="2" fill="#4FD6B0"/>
+<rect x="64.4" y="60" width="4.6" height="14" rx="2" fill="#4FD6B0"/>
+<rect x="74.0" y="60" width="4.6" height="24" rx="2" fill="#4FD6B0"/>
+<rect x="83.6" y="60" width="4.6" height="20" rx="2" fill="#4FD6B0"/>
+<rect x="89.4" y="60" width="4.6" height="30" rx="2" fill="#4FD6B0"/>
+</g>
+<circle cx="100" cy="20" r="6" fill="#F4C550"/>
+</svg>

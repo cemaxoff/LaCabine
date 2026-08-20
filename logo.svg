@@ -1,0 +1,34 @@
+<svg width="400" height="110" viewBox="0 0 400 110" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>La Cabine</title>
+<desc>Logo de La Cabine, studio de doublage amateur : badge sombre avec double forme d'onde rouge et verte suivi du nom en lettres capitales.</desc>
+<defs>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600&amp;family=IBM+Plex+Sans:wght@400&amp;display=swap');
+.wordmark{font-family:'Oswald',sans-serif; font-weight:600; font-size:34px; letter-spacing:1.6px; fill:#F3F1EA;}
+.tagline{font-family:'IBM Plex Sans',sans-serif; font-weight:400; font-size:14px; fill:#8A8D98;}
+</style>
+</defs>
+<rect x="10" y="10" width="90" height="90" rx="20" fill="#0B0C10" stroke="#2A2E3A" stroke-width="1.5"/>
+<line x1="29" y1="55" x2="81" y2="55" stroke="#2A2E3A" stroke-width="1"/>
+<g>
+<rect x="29.0" y="45" width="4" height="10" rx="2" fill="#FF5D5D"/>
+<rect x="37.0" y="37" width="4" height="18" rx="2" fill="#FF5D5D"/>
+<rect x="45.0" y="30" width="4" height="25" rx="2" fill="#FF5D5D"/>
+<rect x="53.0" y="40" width="4" height="15" rx="2" fill="#FF5D5D"/>
+<rect x="61.0" y="26" width="4" height="29" rx="2" fill="#FF5D5D"/>
+<rect x="69.0" y="38" width="4" height="17" rx="2" fill="#FF5D5D"/>
+<rect x="77.0" y="32" width="4" height="23" rx="2" fill="#FF5D5D"/>
+</g>
+<g>
+<rect x="29.0" y="55" width="4" height="8" rx="2" fill="#4FD6B0"/>
+<rect x="37.0" y="55" width="4" height="21" rx="2" fill="#4FD6B0"/>
+<rect x="45.0" y="55" width="4" height="14" rx="2" fill="#4FD6B0"/>
+<rect x="53.0" y="55" width="4" height="27" rx="2" fill="#4FD6B0"/>
+<rect x="61.0" y="55" width="4" height="11" rx="2" fill="#4FD6B0"/>
+<rect x="69.0" y="55" width="4" height="20" rx="2" fill="#4FD6B0"/>
+<rect x="77.0" y="55" width="4" height="16" rx="2" fill="#4FD6B0"/>
+</g>
+<circle cx="90" cy="22" r="5" fill="#F4C550"/>
+<text x="118" y="58" class="wordmark">LA CABINE</text>
+<text x="119" y="80" class="tagline">studio de doublage amateur</text>
+</svg>
